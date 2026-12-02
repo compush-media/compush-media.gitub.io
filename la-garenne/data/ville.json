@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-11-30T17:08+00:00",
- "empreinte": "8bf5a4635bb99804",
+ "maj": "2026-12-02T00:01+00:00",
+ "empreinte": "d4cb4546771d5d67",
  "actus": [
   {
    "titre": "Le Salon des Artistes garennois célèbre sa 40e édition",
@@ -69,13 +69,6 @@
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13301&iddossiercontenu=33"
   },
   {
-   "titre": "Jumelage Allemagne 2027 : les inscriptions sont ouvertes !",
-   "date": "2026-10-01",
-   "resume": "Vous avez entre 12 et 16 ans et souhaitez vivre une expérience internationale, découvrir l’Allemagne et rencontrer de jeunes Allemands ? Les inscriptions au séjour linguistique à Wangen-im-Allgäu…",
-   "image": "",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13936&iddossiercontenu=33"
-  },
-  {
    "titre": "Votre gros électroménager collecté gratuitement au sein de votre domicile",
    "date": "",
    "resume": "À La Garenne-Colombes, ecosystem collecte à votre domicilie le gros électroménager dont vous souhaitez vous défaire, en partenariat avec Paris Ouest la Défense.",
@@ -88,6 +81,13 @@
    "resume": "Les Garennois aident les Garennois. Avec « Un jour, une heure, une minute », la Ville propose à des personnes bénévoles de donner un peu de leur temps pour rendre des petits services ; donner un jour…",
    "image": "https://www.lagarennecolombes.fr/image/Vignette_1j1h1m.png",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=12832&iddossiercontenu=33"
+  },
+  {
+   "titre": "Gardons notre ville propre !",
+   "date": "",
+   "resume": "Déjections canines, dépôts sauvages, non-respect des horaires de sortie des bacs de collecte : les incivilités sont encore trop nombreuses et dégradent l’espace communal, malgré les efforts…",
+   "image": "https://www.lagarennecolombes.fr/image/20220523-01_009-modif_proprete-corbeillevignette.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=12234&iddossiercontenu=33"
   }
  ],
  "agenda": [
