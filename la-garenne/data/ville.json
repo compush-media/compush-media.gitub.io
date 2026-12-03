@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-02T00:01+00:00",
- "empreinte": "d4cb4546771d5d67",
+ "maj": "2026-12-03T05:17+00:00",
+ "empreinte": "806b00313ff6965b",
  "actus": [
   {
    "titre": "Le Salon des Artistes garennois célèbre sa 40e édition",
@@ -13,11 +13,11 @@
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13710&iddossiercontenu=33"
   },
   {
-   "titre": "Grande Collecte Solidaire des Jouets : donnez-leur une seconde vie en novembre !",
-   "date": "2026-09-08",
-   "resume": "À l’approche des fêtes de fin d’année, Paris Ouest La Défense organise aux côtés des éco-organismes Ecomaison et ecosystem la Grande Collecte Solidaire des Jouets. Du 2 au 30 novembre 2026, déposez…",
-   "image": "https://www.lagarennecolombes.fr/image/Aff_40_60_Paris_Ouest_Defense-683x1024.png",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13918&iddossiercontenu=33"
+   "titre": "5e édition de la collecte solidaire au profit des animaux",
+   "date": "",
+   "resume": "Lors de sa quatrième édition, la collecte au profit des animaux avait rencontré un vif succès. Grâce à la mobilisation des Garennois, des bénévoles et de nombreux partenaires, plusieurs centaines…",
+   "image": "https://www.lagarennecolombes.fr/image/2024-11-105_Visuels_collecte_au_profit_des_animaux_page-0001.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13970&iddossiercontenu=33"
   },
   {
    "titre": "Trottinettes électriques : de nouvelles obligations de sécurité à partir d'août 2026",
