@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-03T05:17+00:00",
- "empreinte": "806b00313ff6965b",
+ "maj": "2026-12-04T06:06+00:00",
+ "empreinte": "9bf3046d62a9890a",
  "actus": [
   {
    "titre": "Le Salon des Artistes garennois célèbre sa 40e édition",
@@ -11,6 +11,13 @@
    "resume": "Créé en 1987, le Salon des Artistes garennois rassemble chaque année des artistes de la commune, toutes disciplines confondues. À l’occasion de sa 40e édition, Jacques Biville, ancien commissaire du…",
    "image": "https://www.lagarennecolombes.fr/image/Affiche_salon_des_artistes_garennois.jpg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13710&iddossiercontenu=33"
+  },
+  {
+   "titre": "Festival de la bande dessinée : La BD se raconte à La Garenne-Colombes",
+   "date": "2025-11-27",
+   "resume": "Du 11 au 13 décembre, La Garenne en bulles revient pour une troisième édition. Auteurs et amateurs de bande dessinée se retrouveront à la Médiathèque pour un rendez-vous incontournable mêlant…",
+   "image": "https://www.lagarennecolombes.fr/image/ENI_Salon_de_la_BD_1.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13719&iddossiercontenu=33"
   },
   {
    "titre": "5e édition de la collecte solidaire au profit des animaux",
@@ -32,6 +39,13 @@
    "resume": "Suite à une situation hydrologique qui ne s’est pas améliorée, notamment au niveau de la Marne, les mesures de sensibilisation et de surveillance liées au franchissement du seuil de vigilance de la…",
    "image": "https://www.lagarennecolombes.fr/image/1080x1350_info_niveaux_alerte.jpg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13945&iddossiercontenu=33"
+  },
+  {
+   "titre": "Don du sang à La Garenne : rendez-vous le lundi 28 décembre !",
+   "date": "2026-02-17",
+   "resume": "L’ Établissement français du sang (EFS) lance un appel au don urgent. Il faut impérativement augmenter les réserves en produits sanguins pour garantir la satisfaction des besoins des malades.",
+   "image": "https://www.lagarennecolombes.fr/image/Don_du_sang.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13420&iddossiercontenu=33"
   },
   {
    "titre": "Les travaux réalisés, en cours et à venir à La Garenne-Colombes",
@@ -74,20 +88,6 @@
    "resume": "À La Garenne-Colombes, ecosystem collecte à votre domicilie le gros électroménager dont vous souhaitez vous défaire, en partenariat avec Paris Ouest la Défense.",
    "image": "https://www.lagarennecolombes.fr/image/csm_221012_flyerJDME_GOSB_E2_70__747d6fe473.png",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13259&iddossiercontenu=33"
-  },
-  {
-   "titre": "Découvrez le dispositif ”Un jour, une heure, une minute”",
-   "date": "2026-07-03",
-   "resume": "Les Garennois aident les Garennois. Avec « Un jour, une heure, une minute », la Ville propose à des personnes bénévoles de donner un peu de leur temps pour rendre des petits services ; donner un jour…",
-   "image": "https://www.lagarennecolombes.fr/image/Vignette_1j1h1m.png",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=12832&iddossiercontenu=33"
-  },
-  {
-   "titre": "Gardons notre ville propre !",
-   "date": "",
-   "resume": "Déjections canines, dépôts sauvages, non-respect des horaires de sortie des bacs de collecte : les incivilités sont encore trop nombreuses et dégradent l’espace communal, malgré les efforts…",
-   "image": "https://www.lagarennecolombes.fr/image/20220523-01_009-modif_proprete-corbeillevignette.jpg",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=12234&iddossiercontenu=33"
   }
  ],
  "agenda": [
