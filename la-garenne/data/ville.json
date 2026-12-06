@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-04T06:06+00:00",
- "empreinte": "9bf3046d62a9890a",
+ "maj": "2026-12-06T14:32+00:00",
+ "empreinte": "b6e2f4fd89f9f81b",
  "actus": [
   {
    "titre": "Le Salon des Artistes garennois célèbre sa 40e édition",
@@ -91,22 +91,6 @@
   }
  ],
  "agenda": [
-  {
-   "titre": "Tap Factory",
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "resume": "",
-   "image": "https://www.lagarennecolombes.fr/image/Tap_Factory_bogota_CreditPhoto_VincentPausanias.jpg",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13952&iddossiercontenu=9"
-  },
-  {
-   "titre": "Cat's Claw",
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "resume": "",
-   "image": "https://www.lagarennecolombes.fr/image/Cat_s_Claw.jpg",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13953&iddossiercontenu=9"
-  },
   {
    "titre": "Nathasha St-Pier",
    "debut": "2026-12-12",
