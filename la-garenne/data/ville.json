@@ -2,9 +2,16 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-06T14:32+00:00",
- "empreinte": "b6e2f4fd89f9f81b",
+ "maj": "2026-12-10T21:01+00:00",
+ "empreinte": "bf787920e72a811c",
  "actus": [
+  {
+   "titre": "Conseil municipal du 16 décembre 2026",
+   "date": "2026-11-13",
+   "resume": "Le prochain Conseil municipal se tiendra le mercredi 16 décembre 2026, à 19 heures en Salle du Conseil. Découvrez l’ordre du jour.",
+   "image": "https://www.lagarennecolombes.fr/image/dsd.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=11514&iddossiercontenu=33"
+  },
   {
    "titre": "Le Salon des Artistes garennois célèbre sa 40e édition",
    "date": "2025-11-13",
@@ -81,13 +88,6 @@
    "resume": "De nombreuses solutions ont été déployées pour mieux collecter ces déchets afin de les traiter et ainsi réduire leur impact sur l’environnement. Que ce soit dans votre magasin préféré ou dans votre…",
    "image": "https://www.lagarennecolombes.fr/image/AdobeStock_588171217.jpeg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13301&iddossiercontenu=33"
-  },
-  {
-   "titre": "Votre gros électroménager collecté gratuitement au sein de votre domicile",
-   "date": "",
-   "resume": "À La Garenne-Colombes, ecosystem collecte à votre domicilie le gros électroménager dont vous souhaitez vous défaire, en partenariat avec Paris Ouest la Défense.",
-   "image": "https://www.lagarennecolombes.fr/image/csm_221012_flyerJDME_GOSB_E2_70__747d6fe473.png",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13259&iddossiercontenu=33"
   }
  ],
  "agenda": [
@@ -130,6 +130,46 @@
    "resume": "",
    "image": "https://www.lagarennecolombes.fr/image/Le-chant-de-Berenice_Photo_pour_La_Garenne_assise.jpg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13958&iddossiercontenu=9"
+  },
+  {
+   "titre": "Le repas des fauves",
+   "debut": "2027-01-29",
+   "fin": "2027-01-29",
+   "resume": "",
+   "image": "https://www.lagarennecolombes.fr/image/LeRepasdesFauves-c-RaymondDelalande-DSC_2162.JPG",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13968&iddossiercontenu=9"
+  },
+  {
+   "titre": "Historock l'Antiquité",
+   "debut": "2027-02-05",
+   "fin": "2027-02-05",
+   "resume": "",
+   "image": "https://www.lagarennecolombes.fr/image/Historock_photo_scene.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13966&iddossiercontenu=9"
+  },
+  {
+   "titre": "Tribute to Bessie Smith",
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "resume": "",
+   "image": "https://www.lagarennecolombes.fr/image/PHOTO_TRIBUTE_BESSIE_LEMONNIER_%2B_CHANTEUSE_2.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13967&iddossiercontenu=9"
+  },
+  {
+   "titre": "The Loop",
+   "debut": "2027-02-26",
+   "fin": "2027-02-26",
+   "resume": "",
+   "image": "https://www.lagarennecolombes.fr/image/The_Loop-8.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13965&iddossiercontenu=9"
+  },
+  {
+   "titre": "Le chant des lions",
+   "debut": "2027-03-06",
+   "fin": "2027-03-06",
+   "resume": "",
+   "image": "https://www.lagarennecolombes.fr/image/Le-Chant-des-Lions_025_credit_Fabienne_Rappeneau_HD.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13964&iddossiercontenu=9"
   }
  ]
 }
