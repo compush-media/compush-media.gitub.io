@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-10T21:01+00:00",
- "empreinte": "bf787920e72a811c",
+ "maj": "2026-12-11T22:08+00:00",
+ "empreinte": "19f90cc1e76c3437",
  "actus": [
   {
    "titre": "Conseil municipal du 16 décembre 2026",
@@ -11,13 +11,6 @@
    "resume": "Le prochain Conseil municipal se tiendra le mercredi 16 décembre 2026, à 19 heures en Salle du Conseil. Découvrez l’ordre du jour.",
    "image": "https://www.lagarennecolombes.fr/image/dsd.jpg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=11514&iddossiercontenu=33"
-  },
-  {
-   "titre": "Le Salon des Artistes garennois célèbre sa 40e édition",
-   "date": "2025-11-13",
-   "resume": "Créé en 1987, le Salon des Artistes garennois rassemble chaque année des artistes de la commune, toutes disciplines confondues. À l’occasion de sa 40e édition, Jacques Biville, ancien commissaire du…",
-   "image": "https://www.lagarennecolombes.fr/image/Affiche_salon_des_artistes_garennois.jpg",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13710&iddossiercontenu=33"
   },
   {
    "titre": "Festival de la bande dessinée : La BD se raconte à La Garenne-Colombes",
@@ -88,6 +81,13 @@
    "resume": "De nombreuses solutions ont été déployées pour mieux collecter ces déchets afin de les traiter et ainsi réduire leur impact sur l’environnement. Que ce soit dans votre magasin préféré ou dans votre…",
    "image": "https://www.lagarennecolombes.fr/image/AdobeStock_588171217.jpeg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13301&iddossiercontenu=33"
+  },
+  {
+   "titre": "Votre gros électroménager collecté gratuitement au sein de votre domicile",
+   "date": "",
+   "resume": "À La Garenne-Colombes, ecosystem collecte à votre domicilie le gros électroménager dont vous souhaitez vous défaire, en partenariat avec Paris Ouest la Défense.",
+   "image": "https://www.lagarennecolombes.fr/image/csm_221012_flyerJDME_GOSB_E2_70__747d6fe473.png",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13259&iddossiercontenu=33"
   }
  ],
  "agenda": [
@@ -170,6 +170,14 @@
    "resume": "",
    "image": "https://www.lagarennecolombes.fr/image/Le-Chant-des-Lions_025_credit_Fabienne_Rappeneau_HD.jpg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13964&iddossiercontenu=9"
+  },
+  {
+   "titre": "Marc Antoine Le Bret",
+   "debut": "2027-03-11",
+   "fin": "2027-03-11",
+   "resume": "",
+   "image": "https://www.lagarennecolombes.fr/image/Marc-Antoine_LE_BRET.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13959&iddossiercontenu=9"
   }
  ]
 }
