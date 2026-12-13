@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-11T22:08+00:00",
- "empreinte": "19f90cc1e76c3437",
+ "maj": "2026-12-13T20:04+00:00",
+ "empreinte": "c75b8528eb988535",
  "actus": [
   {
    "titre": "Conseil municipal du 16 décembre 2026",
@@ -91,14 +91,6 @@
   }
  ],
  "agenda": [
-  {
-   "titre": "Nathasha St-Pier",
-   "debut": "2026-12-12",
-   "fin": "2026-12-12",
-   "resume": "",
-   "image": "https://www.lagarennecolombes.fr/image/Natasha_St-Pier_-__credits_Thomas_Braut_.jpg",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13954&iddossiercontenu=9"
-  },
   {
    "titre": "Tom Sawyer",
    "debut": "2026-12-18",
