@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-14T22:57+00:00",
- "empreinte": "093fd3cca6cba8c1",
+ "maj": "2026-12-16T01:23+00:00",
+ "empreinte": "f8335f52289c707a",
  "actus": [
   {
    "titre": "Conseil municipal du 16 décembre 2026",
@@ -14,7 +14,7 @@
   },
   {
    "titre": "5e édition de la collecte solidaire au profit des animaux",
-   "date": "",
+   "date": "2026-12-14",
    "resume": "Lors de sa quatrième édition, la collecte au profit des animaux avait rencontré un vif succès. Grâce à la mobilisation des Garennois, des bénévoles et de nombreux partenaires, plusieurs centaines…",
    "image": "https://www.lagarennecolombes.fr/image/2024-11-105_Visuels_collecte_au_profit_des_animaux_page-0001.jpg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13970&iddossiercontenu=33"
