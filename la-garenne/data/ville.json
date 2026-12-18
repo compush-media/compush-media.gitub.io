@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-16T23:08+00:00",
- "empreinte": "12c2dc98e154f616",
+ "maj": "2026-12-18T11:28+00:00",
+ "empreinte": "14d38c9cae9c8e40",
  "actus": [
   {
    "titre": "Bornes de recharge électriques : ce qui change le 1er janvier",
@@ -11,13 +11,6 @@
    "resume": "À partir du 1er janvier 2027, si vous branchez votre véhicule sur une borne municipale de La Garenne-Colombes, le prix de votre recharge dépendra de la quantité d’électricité consommée, mesurée en…",
    "image": "https://www.lagarennecolombes.fr/image/20250620-05_004_Bornes-recharge-rond-point-Souvenir-Francais.JPG",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13992&iddossiercontenu=33"
-  },
-  {
-   "titre": "5e édition de la collecte solidaire au profit des animaux",
-   "date": "2026-12-14",
-   "resume": "Lors de sa quatrième édition, la collecte au profit des animaux avait rencontré un vif succès. Grâce à la mobilisation des Garennois, des bénévoles et de nombreux partenaires, plusieurs centaines…",
-   "image": "https://www.lagarennecolombes.fr/image/2024-11-105_Visuels_collecte_au_profit_des_animaux_page-0001.jpg",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=13970&iddossiercontenu=33"
   },
   {
    "titre": "Trottinettes électriques : de nouvelles obligations de sécurité à partir d'août 2026",
@@ -88,6 +81,13 @@
    "resume": "Les Garennois aident les Garennois. Avec « Un jour, une heure, une minute », la Ville propose à des personnes bénévoles de donner un peu de leur temps pour rendre des petits services ; donner un jour…",
    "image": "https://www.lagarennecolombes.fr/image/Vignette_1j1h1m.png",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=12832&iddossiercontenu=33"
+  },
+  {
+   "titre": "Gardons notre ville propre !",
+   "date": "",
+   "resume": "Déjections canines, dépôts sauvages, non-respect des horaires de sortie des bacs de collecte : les incivilités sont encore trop nombreuses et dégradent l’espace communal, malgré les efforts…",
+   "image": "https://www.lagarennecolombes.fr/image/20220523-01_009-modif_proprete-corbeillevignette.jpg",
+   "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=12234&iddossiercontenu=33"
   }
  ],
  "agenda": [
