@@ -2,8 +2,8 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-18T11:28+00:00",
- "empreinte": "14d38c9cae9c8e40",
+ "maj": "2026-12-19T10:53+00:00",
+ "empreinte": "502651eb6b6b4ef1",
  "actus": [
   {
    "titre": "Bornes de recharge électriques : ce qui change le 1er janvier",
@@ -91,14 +91,6 @@
   }
  ],
  "agenda": [
-  {
-   "titre": "Tom Sawyer",
-   "debut": "2026-12-18",
-   "fin": "2026-12-18",
-   "resume": "",
-   "image": "https://www.lagarennecolombes.fr/image/TOM_SAWYER_PHOTO_2018_CREDIT_MAXIME_GUERVILLE_11b.jpg",
-   "lien": "https://www.lagarennecolombes.fr/index.php/Agenda?idpage=10049&idmetacontenu=13955&iddossiercontenu=9"
-  },
   {
    "titre": "Maîtrise de Sainte-Croix de Neuilly the Paris Boys Choir",
    "debut": "2027-01-09",
