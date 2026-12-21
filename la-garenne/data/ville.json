@@ -2,13 +2,13 @@
  "_lisez_moi": "Généré par .github/scripts/hl_ville.py à partir des flux RSS de la Ville. Ne pas modifier à la main.",
  "source": "Ville de La Garenne-Colombes",
  "site": "https://www.lagarennecolombes.fr/",
- "maj": "2026-12-21T13:15+00:00",
- "empreinte": "1ca9051890f38f2a",
+ "maj": "2026-12-21T23:07+00:00",
+ "empreinte": "07e16c92807202c7",
  "actus": [
   {
-   "titre": "Ouverture/fermeture des équipements publics le vendredi 25 décembre 2026",
+   "titre": "Ouverture/fermeture des équipements publics le 25/12/2026 et 01/01/2027",
    "date": "2025-10-28",
-   "resume": "Retrouvez, ci-dessous, la liste des établissements ouverts ou fermés le vendredi 25 décembre 2026",
+   "resume": "Retrouvez, ci-dessous, la liste des établissements ouverts ou fermés le vendredi 25 décembre 2026 et vendredi 1er janvier 2027",
    "image": "https://www.lagarennecolombes.fr/image/19430037_10155270753202597_2636433546633437765_n.jpg",
    "lien": "https://www.lagarennecolombes.fr/index.php/Actualites?idpage=10005&idmetacontenu=11939&iddossiercontenu=33"
   },
